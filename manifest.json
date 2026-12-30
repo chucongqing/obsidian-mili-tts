@@ -1,0 +1,9 @@
+{
+  "id": "mili-tts-reader",
+  "name": "Mili TTS 朗读",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "使用本地 mili-tts 离线朗读当前笔记，支持从光标处开始、暂停继续和音色/语速/音高设置。",
+  "author": "Local",
+  "isDesktopOnly": false
+}
